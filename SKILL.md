@@ -1,6 +1,7 @@
 ---
 name: dalio-all-weather
 description: "Build and audit reproducible, research-only A-share All Weather allocations with PandaData, growth-inflation regimes, inverse-volatility risk budgets, quarterly backtests, and risk-contribution diagnostics. Use for current allocations, regime analysis, allocation backtests, or methodology reviews."
+license: GPL-3.0-only
 ---
 
 # A 股全天候资产配置研究
@@ -127,3 +128,7 @@ python -m compileall -q scripts tests
 ```
 
 测试通过只说明程序行为符合研究约定，不说明策略有效或适合实盘。没有服务方 HTTPS 地址时停止真实数据命令。统计和数据定义见 `references/methodology.md` 与 `references/data-mapping.md`。
+
+## 运行与维护
+
+QuantSkills 发布维护者为 abgyjaguo。请保留完整仓库，按照 [运行说明](agents/portable-loader.md) 使用同一套脚本。数据来源、参数和适用假设见 [项目说明](README.md)。数据缺失、样本选择和交易成本会限制结论的适用范围。仅供研究与教育，使用前请核对数据授权与风险，不构成投资建议。
