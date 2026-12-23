@@ -5,7 +5,7 @@ metadata:
   repository_url: https://github.com/quantskills/skill-dalio-all-weather
   project_type: skill
   collection: asset-allocation
-  license: MIT
+  license: GPL-3.0-only
   category: trader-research
   tags:
     - all-weather
